@@ -315,11 +315,6 @@ At minimum, validate:
 
 These commands are good maintenance checks when editing the pack:
 
-```powershell
-rg -n "affaan-m|Vercel Agent Browser|Claude-only|CLAUDE\.md" agents skills
-rg -n "db-review|name:\s*lgpd-reviewer" agents skills
-```
-
 For file inventory:
 
 ```powershell
